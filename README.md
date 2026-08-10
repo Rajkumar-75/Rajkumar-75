@@ -98,7 +98,7 @@ Web app to record, calculate, and visualize student academic results.
 </tr>
 </table>
 <p align="center">
-  <a href="https://rajkumarz.netlify.app"><img src="https://img.shields.io/badge/View%20Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+  <a href="https://www.rajkumardev.in/"><img src="https://img.shields.io/badge/View%20Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 </p>
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
 📊 GitHub Analytics
