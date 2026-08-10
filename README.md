@@ -132,7 +132,7 @@ Web app to record, calculate, and visualize student academic results.
 <a href="https://github.com/Rajkumar-75">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="https://rajkumarz.netlify.app">
+<a href="https://www.rajkumardev.in/">
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 <a href="mailto:rajkumar.webdev0@gmail.com">
