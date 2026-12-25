@@ -1,0 +1,244 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" fill="none">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="8" y="8" width="1184" height="324" rx="22" />
+    </clipPath>
+
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050814" />
+      <stop offset="50%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#09071A" />
+    </linearGradient>
+
+    <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00C2FF" stop-opacity="0.85">
+        <animate attributeName="stop-color" values="#00C2FF;#6A00FF;#00E5FF;#00C2FF" dur="7s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#6A00FF" stop-opacity="0.55">
+        <animate attributeName="stop-color" values="#6A00FF;#00E5FF;#A855F7;#6A00FF" dur="7s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#00C2FF" stop-opacity="0.85">
+        <animate attributeName="stop-color" values="#00C2FF;#A855F7;#00C2FF;#00C2FF" dur="7s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="nameGrad" x1="-100%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="30%" stop-color="#7EE8FA" />
+      <stop offset="50%" stop-color="#FFFFFF" />
+      <stop offset="70%" stop-color="#B589FF" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+      <animate attributeName="x1" values="-100%;0%;-100%" dur="6s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="100%;200%;100%" dur="6s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <linearGradient id="waveGrad1" x1="0" y1="220" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00C2FF" stop-opacity="0.24" />
+      <stop offset="50%" stop-color="#6A00FF" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#00C2FF" stop-opacity="0.22" />
+    </linearGradient>
+
+    <linearGradient id="waveGrad2" x1="1200" y1="240" x2="0" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6A00FF" stop-opacity="0.32" />
+      <stop offset="55%" stop-color="#00C2FF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.28" />
+    </linearGradient>
+
+    <linearGradient id="beamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00C2FF" stop-opacity="0" />
+      <stop offset="45%" stop-color="#00C2FF" stop-opacity="1" />
+      <stop offset="55%" stop-color="#A855F7" stop-opacity="1" />
+      <stop offset="100%" stop-color="#6A00FF" stop-opacity="0" />
+      <animate attributeName="x1" values="-60%;100%" dur="3.5s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="0%;160%" dur="3.5s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <radialGradient id="auraLeft" cx="0.2" cy="0.35" r="0.55">
+      <stop offset="0%" stop-color="#00C2FF" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#00C2FF" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="auraRight" cx="0.82" cy="0.5" r="0.45">
+      <stop offset="0%" stop-color="#6A00FF" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#00C2FF" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="coreGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#00C2FF" stop-opacity="0.45" />
+      <stop offset="65%" stop-color="#6A00FF" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#6A00FF" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="cyberGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1" />
+      <circle cx="0" cy="0" r="1" fill="#38BDF8" fill-opacity="0.15" />
+    </pattern>
+
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace; }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.2; }
+        50% { opacity: 0.95; }
+      }
+      @keyframes floatA {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-7px); }
+      }
+      @keyframes floatB {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(7px); }
+      }
+      .tw1 { animation: twinkle 3.2s ease-in-out infinite; }
+      .tw2 { animation: twinkle 4.5s ease-in-out 1.1s infinite; }
+      .tw3 { animation: twinkle 2.8s ease-in-out 0.6s infinite; }
+      .flA { animation: floatA 4.6s ease-in-out infinite; }
+      .flB { animation: floatB 5.2s ease-in-out infinite; }
+      .flC { animation: floatA 5.8s ease-in-out 1.2s infinite; }
+    </style>
+  </defs>
+
+  <!-- Main Card Frame -->
+  <rect x="8" y="8" width="1184" height="324" rx="22" fill="url(#bgGrad)" />
+
+  <g clip-path="url(#cardClip)">
+    <!-- Cyber Grid & Ambient Auras -->
+    <rect x="8" y="8" width="1184" height="324" fill="url(#cyberGrid)" />
+    <rect x="8" y="8" width="1184" height="324" fill="url(#auraLeft)" />
+    <rect x="8" y="8" width="1184" height="324" fill="url(#auraRight)" />
+
+    <!-- Twinkling Stars -->
+    <circle cx="480" cy="52" r="1.6" fill="#7DD3FC" class="tw1" />
+    <circle cx="565" cy="88" r="1.2" fill="#C4B5FD" class="tw2" />
+    <circle cx="670" cy="44" r="1.8" fill="#38BDF8" class="tw3" />
+    <circle cx="735" cy="115" r="1.4" fill="#A78BFA" class="tw1" />
+    <circle cx="1135" cy="55" r="1.7" fill="#7DD3FC" class="tw2" />
+    <circle cx="1150" cy="240" r="1.3" fill="#C4B5FD" class="tw3" />
+    <circle cx="420" cy="275" r="1.5" fill="#38BDF8" class="tw2" />
+    <circle cx="770" cy="288" r="1.6" fill="#A78BFA" class="tw1" />
+
+    <!-- Floating Code Glyphs -->
+    <text x="595" y="74" class="mono flA" font-size="15" font-weight="600" fill="#38BDF8" fill-opacity="0.24">{ }</text>
+    <text x="695" y="255" class="mono flB" font-size="14" font-weight="600" fill="#A78BFA" fill-opacity="0.25">=&gt;</text>
+    <text x="520" y="285" class="mono flC" font-size="13" font-weight="600" fill="#00C2FF" fill-opacity="0.22">&lt;MERN /&gt;</text>
+
+    <!-- Animated Aurora Waves -->
+    <path fill="url(#waveGrad1)">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M 8 272 Q 300 225 600 268 T 1192 252 L 1192 332 L 8 332 Z;
+                M 8 258 Q 320 295 620 250 T 1192 276 L 1192 332 L 8 332 Z;
+                M 8 272 Q 300 225 600 268 T 1192 252 L 1192 332 L 8 332 Z" />
+    </path>
+    <path fill="url(#waveGrad2)">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M 8 292 Q 280 318 590 278 T 1192 288 L 1192 332 L 8 332 Z;
+                M 8 282 Q 310 252 640 295 T 1192 268 L 1192 332 L 8 332 Z;
+                M 8 292 Q 280 318 590 278 T 1192 288 L 1192 332 L 8 332 Z" />
+    </path>
+    <!-- Glowing Wave Crest Line -->
+    <path fill="none" stroke="#00C2FF" stroke-opacity="0.45" stroke-width="1.5">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M 8 272 Q 300 225 600 268 T 1192 252;
+                M 8 258 Q 320 295 620 250 T 1192 276;
+                M 8 272 Q 300 225 600 268 T 1192 252" />
+    </path>
+
+    <!-- Left Content Column -->
+    <!-- Status Telemetry Pill -->
+    <rect x="64" y="48" width="298" height="30" rx="15" fill="#0F172A" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.2" />
+    <circle cx="84" cy="63" r="4.5" fill="#22C55E" />
+    <circle cx="84" cy="63" r="4.5" fill="none" stroke="#22C55E" stroke-width="1.5">
+      <animate attributeName="r" values="4.5;11;4.5" dur="2.2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.85;0;0.85" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <text x="100" y="67.5" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#A5F3FC">OPEN TO WORK • MERN &amp; AI</text>
+
+    <!-- Hero Display Name -->
+    <text x="64" y="150" class="sans" font-size="62" font-weight="800" letter-spacing="-0.8" fill="url(#nameGrad)">RAJKUMAR P</text>
+
+    <!-- Animated Neon Accent Beam -->
+    <rect x="64" y="168" width="380" height="3" rx="1.5" fill="#1E293B" />
+    <rect x="64" y="168" width="380" height="3" rx="1.5" fill="url(#beamGrad)" />
+
+    <!-- Role Subtitle -->
+    <text x="64" y="206" class="sans" font-size="21" font-weight="600" fill="#E2E8F0">
+      Full Stack Developer
+      <tspan fill="#00C2FF" dx="8">•</tspan>
+      <tspan fill="#CBD5E1" dx="8">MERN Stack</tspan>
+      <tspan fill="#A855F7" dx="8">•</tspan>
+      <tspan fill="#CBD5E1" dx="8">AI Builder</tspan>
+    </text>
+
+    <!-- Location & Degree Metadata (Vector Icons, zero OS emoji mismatch) -->
+    <g transform="translate(64, 232)">
+      <!-- Pin Icon -->
+      <path d="M7 1.5C4.5 1.5 2.5 3.5 2.5 6C2.5 9.3 7 14 7 14C7 14 11.5 9.3 11.5 6C11.5 3.5 9.5 1.5 7 1.5ZM7 7.6C6.1 7.6 5.4 6.9 5.4 6C5.4 5.1 6.1 4.4 7 4.4C7.9 4.4 8.6 5.1 8.6 6C8.6 6.9 7.9 7.6 7 7.6Z" fill="#00C2FF" />
+      <text x="20" y="12.5" class="sans" font-size="14" font-weight="500" fill="#94A3B8">Tamil Nadu, India</text>
+
+      <!-- Terminal / Code Icon -->
+      <g transform="translate(168, 0)">
+        <rect x="1" y="2" width="14" height="11" rx="2.5" stroke="#A855F7" stroke-width="1.5" fill="none" />
+        <path d="M4.5 5.5 L7 7.5 L4.5 9.5 M8.5 9.5 H11.5" stroke="#A855F7" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+        <text x="22" y="12.5" class="sans" font-size="14" font-weight="500" fill="#94A3B8">B.E. Computer Science (Final Year)</text>
+      </g>
+    </g>
+
+    <!-- Right Side: Animated Orbital Tech Core (Center at 965, 165) -->
+    <circle cx="965" cy="165" r="128" fill="url(#coreGlow)" />
+
+    <!-- Outer Dashed Ring Rotating Clockwise -->
+    <g>
+      <circle cx="965" cy="165" r="106" stroke="#00C2FF" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="10 8" />
+      <circle cx="1071" cy="165" r="4.5" fill="#00C2FF" />
+      <circle cx="859" cy="165" r="3.5" fill="#A855F7" />
+      <animateTransform attributeName="transform" type="rotate" from="0 965 165" to="360 965 165" dur="26s" repeatCount="indefinite" />
+    </g>
+
+    <!-- Middle Gradient Arcs Rotating Counter-Clockwise -->
+    <g>
+      <circle cx="965" cy="165" r="78" stroke="#7C3AED" stroke-opacity="0.65" stroke-width="2.2" stroke-dasharray="130 55 85 55" stroke-linecap="round" />
+      <circle cx="965" cy="111" r="3" fill="#38BDF8" />
+      <circle cx="965" cy="243" r="4" fill="#A855F7" />
+      <animateTransform attributeName="transform" type="rotate" from="360 965 165" to="0 965 165" dur="16s" repeatCount="indefinite" />
+    </g>
+
+    <!-- Inner Ring -->
+    <circle cx="965" cy="165" r="52" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2">
+      <animate attributeName="r" values="50;55;50" dur="4s" repeatCount="indefinite" />
+      <animate attributeName="stroke-opacity" values="0.25;0.65;0.25" dur="4s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Central Hexagon Badge -->
+    <polygon points="965,127 998,146 998,184 965,203 932,184 932,146" fill="#0F172A" stroke="#00C2FF" stroke-width="2" />
+    <text x="965" y="172" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#F8FAFC">&lt;/&gt;</text>
+
+    <!-- 4 Corner Floating Tech Pills around Orbit -->
+    <g class="flA">
+      <rect x="782" y="64" width="78" height="26" rx="13" fill="#0F172A" fill-opacity="0.92" stroke="#00C2FF" stroke-opacity="0.5" stroke-width="1" />
+      <circle cx="797" cy="77" r="3.2" fill="#61DAFB" />
+      <text x="807" y="81" class="mono" font-size="11.5" font-weight="600" fill="#E2E8F0">React</text>
+    </g>
+
+    <g class="flB">
+      <rect x="1062" y="64" width="84" height="26" rx="13" fill="#0F172A" fill-opacity="0.92" stroke="#22C55E" stroke-opacity="0.5" stroke-width="1" />
+      <circle cx="1077" cy="77" r="3.2" fill="#22C55E" />
+      <text x="1087" y="81" class="mono" font-size="11.5" font-weight="600" fill="#E2E8F0">Node.js</text>
+    </g>
+
+    <g class="flC">
+      <rect x="774" y="242" width="90" height="26" rx="13" fill="#0F172A" fill-opacity="0.92" stroke="#3178C6" stroke-opacity="0.6" stroke-width="1" />
+      <circle cx="789" cy="255" r="3.2" fill="#3178C6" />
+      <text x="799" y="259" class="mono" font-size="11.5" font-weight="600" fill="#E2E8F0">TS / JS</text>
+    </g>
+
+    <g class="flA">
+      <rect x="1058" y="242" width="92" height="26" rx="13" fill="#0F172A" fill-opacity="0.92" stroke="#A855F7" stroke-opacity="0.55" stroke-width="1" />
+      <circle cx="1073" cy="255" r="3.2" fill="#47A248" />
+      <text x="1083" y="259" class="mono" font-size="11.5" font-weight="600" fill="#E2E8F0">MongoDB</text>
+    </g>
+  </g>
+
+  <!-- Crisp Animated Outer Border -->
+  <rect x="8" y="8" width="1184" height="324" rx="22" stroke="url(#borderGlow)" stroke-width="1.5" fill="none" />
+</svg>
